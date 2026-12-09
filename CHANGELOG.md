@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file.
 
+## [4.20.5] - unreleased
+
+### Changes in pom.xml
+
+- Update `mapapps.version` property to `4.20.5`
+- Update `ct.jsregistry.version` property to `2.2.2`
+- Update `nodeVersion` via `frontend-maven-plugin` to `v22.23.4`
+- Update `pnpm` via `frontend-maven-plugin` to `11.28.9`
+
+### Changes in package.json
+
+- Update `pnpm` (`packageManager`) to `11.28.9`
+- In the devDependencies section, update `@conterra/ct-mapapps-typings` to `4.20.4`, `ct-mapapps-gulp-js` to `0.10.18`,
+  `vite` to `7.3.8` (fixes [GHSA-p4f5-76q4-ffq7](https://github.com/vitejs/vite/security/advisories/GHSA-p4f5-76q4-ffq7)),
+  `mocha` to `11.8.0`, `puppeteer` to `25.1.0`, `@playwright/test` to `^1.63.0` and `tsx` to `^4.23.13`.
+
+### Changes in pnpm-workspace.yaml
+
+- Raise the `overrides` for `handlebars` to `^4.7.10`, `minimatch@9` to `^9.0.9` and `ws@8` to `^8.21.3`.
+
 ## [4.20.4] - 21.09.2026
 
 - Add `csp.middleware.js` to support Content Security Policy (CSP) headers in the development server.
