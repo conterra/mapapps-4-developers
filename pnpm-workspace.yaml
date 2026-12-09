@@ -20,7 +20,6 @@ overrides:
   "follow-redirects": "^1.16.0"
   "glob@10": "^10.5.0"
   "glob@11": "^11.1.0"
-  "handlebars": "^4.7.9"
   "immutable@3": "^3.8.4"
   "ip-address": "^10.3.1"
   "js-yaml@4": "^4.3.2"
@@ -28,7 +27,6 @@ overrides:
   "lodash": "^4.18.1"
   "lodash.template": "^4.18.1"
   "minimatch@3": "^3.1.4"
-  "minimatch@9": "^9.0.7"
   "minimatch@10": "^10.2.3"
   "nanoid@3": "^3.3.18"
   "path-to-regexp@8": "^8.4.0"
@@ -40,8 +38,11 @@ overrides:
   "serialize-javascript@6": "^7.0.5"
   "socket.io-parser": "^4.2.7"
   "underscore": "^1.13.8"
-  "ws@8": "^8.21.0"
   "yaml@2": "^2.8.3"
+  "handlebars@>=4.0.0 <4.7.10": "^4.7.10"
+  "minimatch@>=9.0.0 <9.0.9": "9.0.9"
+  "vite@>=7.0.0 <7.3.8": "7.3.8"
+  "ws@>=8.0.0 <8.20.1": "8.23.1"
 
 onlyBuiltDependencies:
   - "esbuild"
@@ -62,3 +63,10 @@ allowBuilds:
   puppeteer: true
   "@vaadin/vaadin-usage-statistics": false
   es5-ext: false
+
+minimumReleaseAgeExcludePrune: true
+minimumReleaseAgeExclude:
+  - fast-uri@3.1.7
+  - ct-mapapps-gulp-js@0.10.18
+  - ct-mapapps-browser-sync@0.0.48
+  - "@arcgis/core@5.2.12"

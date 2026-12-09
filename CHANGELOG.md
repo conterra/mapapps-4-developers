@@ -2,6 +2,35 @@
 
 All notable changes to this project will be documented in this file.
 
+## [4.21.0] - tbd
+
+See [MIGRATION.md](./MIGRATION.md#421) for the changes required in your bundles.
+
+- Update `@arcgis/core` in the `manifest.json` of the bundles `sample_camera` and `sample_camera_js` to `~5.2.12`.
+- Remove the unused entry `node_modules/arcgis-js-api/index.d.ts` from `include` in `tsconfig.json`.
+
+### Changes in pom.xml
+
+- Update `mapapps.version` property to `4.21.0`
+- Update `ct.jsregistry.version` property to `2.2.2`
+- Update `frontend-maven-plugin` to `2.0.2`
+- Update `nodeVersion` to `v26.13.1` and `pnpmVersion` to `12.27.0` in the `frontend-maven-plugin` configuration
+- Update Maven plugins: `maven-resources-plugin` to `3.5.0`, `maven-jar-plugin` to `3.5.1`, `properties-maven-plugin` to `1.5.0`, `build-helper-maven-plugin` to `3.9.0`, `maven-enforcer-plugin` to `3.7.0` and `maven-dependency-plugin` to `3.11.0`
+
+### Changes in package.json
+
+- Update `pnpm` (`packageManager`) to `12.27.0`
+- Update `@arcgis/core` to `5.2.12`. This is a major version change of the ArcGIS Maps SDK for JavaScript, see [MIGRATION.md](./MIGRATION.md#421).
+- Update `@conterra/ct-mapapps-typings` to `4.21.0-next.20261208034610`
+- In the devDependencies section, update `@conterra/reactivity-core` to `0.8.9`, `@playwright/test` to `^1.63.0`,
+  `@types/node` to `^26.0.0`, `ct-mapapps-gulp-js` to `0.10.18`, `mocha` to `11.8.0`, `puppeteer` to `^26.0.0`
+  and `tsx` to `^4.23.13`.
+
+### Changes in pnpm-workspace.yaml
+
+- Update the `overrides` for `vite`, `ws`, `minimatch` and `handlebars`.
+- Add `minimumReleaseAgeExclude` entries for `@arcgis/core@5.2.12`, `ct-mapapps-gulp-js@0.10.18`, `ct-mapapps-browser-sync@0.0.48` and `fast-uri@3.1.7`.
+
 ## [4.20.4] - 21.09.2026
 
 - Add `csp.middleware.js` to support Content Security Policy (CSP) headers in the development server.

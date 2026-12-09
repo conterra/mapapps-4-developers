@@ -12,7 +12,7 @@ For detailed documentation on how to use map.apps for Developers to extend map.a
 
 - Java >= 17
 - Maven >= 3.9.0
-- pnpm >= 11.8.0
+- pnpm >= 12.27.0
 
 ## Quick start
 
@@ -69,6 +69,10 @@ We also recommend installing the VS Code Extension for Playwright, which allows 
 For details about end-to-end testing refer to the [Developer's Guide](https://docs.conterra.de/en/mapapps/latest/developersguide/guides/testing/end-to-end-testing.html).
 
 ## Updating from older versions
+
+### from 4.20.4 to 4.21.0
+
+See [Changelog](./CHANGELOG.md#4210---tbd) and [Migration Guide](./MIGRATION.md#421)
 
 ### from 4.20.3 to 4.20.4
 

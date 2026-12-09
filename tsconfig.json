@@ -15,5 +15,5 @@
         "skipLibCheck": true,
         "esModuleInterop": true
     },
-    "include": ["src", "node_modules/arcgis-js-api/index.d.ts", "playwright.config.ts"]
+    "include": ["src", "playwright.config.ts"]
 }

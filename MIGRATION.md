@@ -3,6 +3,28 @@
 This file contains notes for the migration of bundles to new minor versions of map.apps 4.
 The changes described here were not made to map.apps interfaces but concern changes in the ArcGIS API for JavaScript.
 
+## 4.21
+
+### ArcGIS Maps SDK for JavaScript 5.x
+
+map.apps 4.21 uses version 5.2 of the ArcGIS Maps SDK for JavaScript (`@arcgis/core` 5.2.12). map.apps 4.20 used version 4.33. This is a major version change of the SDK.
+
+Update the dependency declarations:
+
+- `package.json`: `"@arcgis/core": "5.2.12"`
+- `manifest.json` of every bundle that uses `@arcgis/core` (e.g. `src/main/js/bundles/sample_camera/manifest.json`): change `"@arcgis/core": "^4.33.0"` to `"@arcgis/core": "~5.2.12"`
+
+Review your own code against the breaking changes of the 5.0 release of the ArcGIS Maps SDK for JavaScript, see the [release notes](https://developers.arcgis.com/javascript/latest/release-notes/).
+
+### Build tooling
+
+- Node.js 26 (`nodeVersion` `v26.13.1`) and pnpm 12 (`pnpmVersion` `12.27.0`, `packageManager` in `package.json`) are used. Install Node.js 26 if you run the build outside Maven.
+- Delete `node_modules` and run `pnpm install` to regenerate `pnpm-lock.yaml`.
+
+### Changes in tsconfig.json
+
+- Remove `node_modules/arcgis-js-api/index.d.ts` from `include`. The file is not provided any more.
+
 ## 4.20
 
 ### Bundle renaming
